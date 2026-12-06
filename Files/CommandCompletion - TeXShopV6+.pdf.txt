@@ -1,0 +1,1 @@
+Updated full Command Completion Documentation for TeXShop 6+.

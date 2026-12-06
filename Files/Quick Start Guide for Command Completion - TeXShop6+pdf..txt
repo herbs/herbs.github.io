@@ -1,0 +1,1 @@
+Updated Quick Start Guide for Command Completion for TeXShop 6+.
